@@ -1,0 +1,16 @@
+a {
+text-decoration: none;
+  color: white;
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    background-color: #ff5722;
+    color: white;
+    scale: 1.05;
+  }
+  &:active {
+    background-color: #4caf50;
+    scale: 0.95;
+    opacity: 0.8;
+  }
+}

@@ -45,6 +45,9 @@ export function Calculator() {
         return;
       }
       setCalcSymbols([result]);
+      if (result === Infinity || result === -Infinity) {
+        setIsErrCalc(true);
+      }
     } catch {
       setCalcSymbols(['E','r','r','o','r']);
       setIsErrCalc(true);

@@ -8,3 +8,14 @@
 h1 {
   font-family: 'Doto', sans-serif;
 }
+
+@media (min-width: 1200px) {
+  .app {
+    scale: 1.25;
+  }
+}
+@media (max-width: 420px) {
+  .app {
+    scale: 0.75;
+  }
+}
