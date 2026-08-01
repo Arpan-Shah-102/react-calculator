@@ -7,39 +7,41 @@ import './App.css'
 
 function App() {
   return (
-    <div className="app">
+    <>
       <Nav />
-      <Routes>
-        <Route
-          index
-          path="/"
-          element={
-            <>
-              <h1>React Calculator</h1>
-              <Calculator />
-            </>
-          }
-        />
-        <Route
-          path="/about"
-          element={
-            <>
-              <h1>About</h1>
-              <About />
-            </>
-          }
-        />
-        <Route
-          path="*"
-          element={
-            <>
-              <h1>404 - Page Not Found</h1>
-              <Page404 />
-            </>
-          }
-        />
-      </Routes>
-    </div>
+      <div className="app">
+        <Routes>
+          <Route
+            index
+            path="/"
+            element={
+              <>
+                <h1>React Calculator</h1>
+                <Calculator />
+              </>
+            }
+          />
+          <Route
+            path="/about"
+            element={
+              <>
+                <h1>About</h1>
+                <About />
+              </>
+            }
+          />
+          <Route
+            path="*"
+            element={
+              <>
+                <h1>404 - Page Not Found</h1>
+                <Page404 />
+              </>
+            }
+          />
+        </Routes>
+      </div>
+    </>
   )
 }
 
