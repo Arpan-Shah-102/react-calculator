@@ -1,0 +1,27 @@
+button {
+  font-family: 'Source Code Pro', monospace;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  background-color: #191919;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 50px;
+  transform: all 0.2s ease-in-out;
+
+  &.special {
+    background-color: #ff5722;
+    color: white;
+  }
+  &.special2 {
+    background-color: #4caf50;
+    color: white;
+  }
+
+  &:hover {
+    scale: 1.05;
+  }
+  &:active {
+    scale: 0.95;
+    opacity: 0.8;
+  }
+}

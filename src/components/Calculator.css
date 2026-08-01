@@ -1,0 +1,19 @@
+.calculator-display {
+  font-family: 'Doto', monospace;
+  font-size: 36px;
+  color: #0f0;
+  text-align: right;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #191919;
+  width: 372px;
+  height: 65px;
+}
+
+.calculator-buttons {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
