@@ -1,5 +1,6 @@
 a {
-text-decoration: none;
+  text-decoration: underline #ff5722;
+  font-weight: bold;
   color: white;
   transition: all 0.2s ease-in-out;
 
@@ -12,5 +13,6 @@ text-decoration: none;
     background-color: #4caf50;
     scale: 0.95;
     opacity: 0.8;
+    text-decoration: underline #4caf50;
   }
 }

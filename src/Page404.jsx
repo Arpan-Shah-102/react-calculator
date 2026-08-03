@@ -6,10 +6,9 @@ export function Page404() {
   return (
     <>
       <p>
-        Please go back to the main page
-        <NavLink
+        Please go back to the main page <NavLink
           to="/"
-          onClick={() => { playSound('clk'); }}
+          onClick={() => { playSound('calc'); }}
         >
           here
         </NavLink>.

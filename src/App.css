@@ -14,8 +14,13 @@ h1 {
     scale: 1.25;
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 500px) {
   .app {
     scale: 0.75;
+  }
+}
+@media (max-width: 350px) {
+  .app {
+    scale: 0.65;
   }
 }

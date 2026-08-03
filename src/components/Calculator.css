@@ -1,13 +1,21 @@
+.calculator {
+  background: linear-gradient(135deg, azure, lavenderblush);
+  padding: 20px;
+  border-radius: 28px;
+  border: 8px solid lightslategray;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
 .calculator-display {
   font-family: 'Doto', monospace;
   font-size: 36px;
   color: #0f0;
   text-align: right;
   padding: 10px;
-  border: 1px solid #ccc;
+  border: 2px solid lightslategray;
   border-radius: 5px;
   background-color: #191919;
-  width: 372px;
+  width: 373px;
   height: 65px;
 }
 
@@ -15,6 +23,7 @@
   margin-top: 10px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 60px);
   gap: 10px;
   width: 100%
 }
