@@ -1,6 +1,7 @@
-import { useState, useEffect, useCallback } from 'react'
-import { evaluate } from 'mathjs'
-import { Button } from './Button.jsx'
+import { useState, useEffect, useCallback } from 'react';
+import { playSound } from '../utils/sfx.js'
+import { evaluate } from 'mathjs';
+import { Button } from './Button.jsx';
 import './Calculator.css';
 
 export function Calculator() {
@@ -59,14 +60,18 @@ export function Calculator() {
       const key = event.key;
       if (key === 'Enter' || key === '=') {
         calculateResult();
+        playSound('calc');
       } else if (key === 'Backspace' || key === 'd' || key === 'D') {
         removeSymbol();
         setIsErrCalc(false);
+        playSound('calc');
       } else if (key === 'Escape' || key === 'c' || key === 'C') {
         setCalcSymbols([]);
         setIsErrCalc(false);
+        playSound('calc');
       } else if (/[0-9+\-*/().]/.test(key)) {
         addSymbol(key);
+        playSound('clk');
       } else {
         return;
       }
@@ -92,13 +97,17 @@ export function Calculator() {
               if (symbol === 'D') {
                 removeSymbol();
                 setIsErrCalc(false);
+                playSound('calc');
               } else if (symbol === 'C') {
                 setCalcSymbols([]);
                 setIsErrCalc(false);
+                playSound('calc');
               } else if (symbol === '=') {
                 calculateResult();
+                playSound('calc');
               } else {
                 addSymbol(symbol);
+                playSound('clk');
               }
             }}
           />

@@ -9,6 +9,7 @@ This is my first React project, built after finishing a tutorial. It is a simple
 - Small screen and large screen support
 - Multiple Pages
 - 404 Handling
+- Sound Effects
 
 ## Technologies Used
 - React
@@ -17,6 +18,9 @@ This is my first React project, built after finishing a tutorial. It is a simple
 - React Router
 
 ## Setup
+### Online
+1. Visit [React Calculator] (https://react-calculator-seven-lac.vercel.app)
+### Download
 1. Download or clone the project
 2. Open the project folder in your terminal
 3. Install dependencies with `npm install`
