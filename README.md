@@ -19,13 +19,13 @@ This is my first React project, built after finishing a tutorial. It is a simple
 
 ## Setup
 ### Online
-1. Visit [React Calculator] (https://react-calculator-seven-lac.vercel.app)
+1. Visit [React Calculator](https://react-calculator-seven-lac.vercel.app)
 ### Download
 1. Download or clone the project
 2. Open the project folder in your terminal
 3. Install dependencies with `npm install`
 4. Start the app with `npm run dev`
-5. Open `http://localhost:5173/` in your browser
+5. Open [http://localhost:5173/](http://localhost:5173/) in your browser
 
 ## Project Structure
 
